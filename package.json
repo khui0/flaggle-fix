@@ -15,7 +15,7 @@
     "eslint": "^8.38.0",
     "eslint-plugin-promise": "^6.1.1",
     "eslint-plugin-vue": "^8.2.0",
-    "nuxt": "^3.1.1",
+    "nuxt": "^3.19.0",
     "postcss": "^8.4.14",
     "postcss-bem-linter": "^4.0.1",
     "postcss-html": "^1.4.1",
